@@ -184,6 +184,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("-t", "--text", help="text to speak")
     parser.add_argument("-f", "--file", help="read text from a file (UTF-8)")
     parser.add_argument("-o", "--out", help="output file (default: voice.<ext>)")
+    print('h')
     parser.add_argument(
         "-e",
         "--engine",
